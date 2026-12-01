@@ -1,0 +1,12 @@
+Day 1 – Git & GitHub Fundamentals
+
+
+Install and configure Git and VS Code.
+
+Create a repository with README and .gitignore.
+
+Practise commits.
+
+Create a GitHub repository, push and clone.
+
+Create a feature branch, pull request, merge and delete the branch.
